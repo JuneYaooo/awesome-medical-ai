@@ -444,6 +444,8 @@
 | [octopus](https://github.com/luntergroup/octopus) | ![](https://img.shields.io/github/stars/luntergroup/octopus?style=flat-square) | ⭐ C | Bayesian haplotype-based mutation calling |
 | [PhyKIT](https://github.com/JLSteenwyk/PhyKIT) | ![](https://img.shields.io/github/stars/JLSteenwyk/PhyKIT?style=flat-square) | ⭐ C | a UNIX shell toolkit for processing and analyzing multiple sequence alignments and phylogenies |
 | [simplesam](https://github.com/mdshw5/simplesam) | ![](https://img.shields.io/github/stars/mdshw5/simplesam?style=flat-square) | ⭐ C | Simple pure Python SAM parser and objects for working with SAM records |
+| [orthofisher](https://github.com/JLSteenwyk/orthofisher) | ![](https://img.shields.io/github/stars/JLSteenwyk/orthofisher?style=flat-square) | ⭐ C | a broadly applicable tool for automated gene identification and retrieval |
+| [orthosnap](https://github.com/JLSteenwyk/orthosnap) | ![](https://img.shields.io/github/stars/JLSteenwyk/orthosnap?style=flat-square) | ⭐ C | a tree splitting and pruning algorithm for retrieving single-copy orthologs from gene family trees |
 
 ---
 
