@@ -446,6 +446,7 @@
 | [simplesam](https://github.com/mdshw5/simplesam) | ![](https://img.shields.io/github/stars/mdshw5/simplesam?style=flat-square) | ⭐ C | Simple pure Python SAM parser and objects for working with SAM records |
 | [orthofisher](https://github.com/JLSteenwyk/orthofisher) | ![](https://img.shields.io/github/stars/JLSteenwyk/orthofisher?style=flat-square) | ⭐ C | a broadly applicable tool for automated gene identification and retrieval |
 | [orthosnap](https://github.com/JLSteenwyk/orthosnap) | ![](https://img.shields.io/github/stars/JLSteenwyk/orthosnap?style=flat-square) | ⭐ C | a tree splitting and pruning algorithm for retrieving single-copy orthologs from gene family trees |
+| [ClipKIT](https://github.com/JLSteenwyk/ClipKIT) | ![](https://img.shields.io/github/stars/JLSteenwyk/ClipKIT?style=flat-square) | ⭐ C | a multiple sequence alignment-trimming algorithm for accurate phylogenomic inference |
 
 ---
 
