@@ -453,6 +453,8 @@
 | [orthofisher](https://github.com/JLSteenwyk/orthofisher) | ![](https://img.shields.io/github/stars/JLSteenwyk/orthofisher?style=flat-square) | ⭐ C | a broadly applicable tool for automated gene identification and retrieval |
 | [orthosnap](https://github.com/JLSteenwyk/orthosnap) | ![](https://img.shields.io/github/stars/JLSteenwyk/orthosnap?style=flat-square) | ⭐ C | a tree splitting and pruning algorithm for retrieving single-copy orthologs from gene family trees |
 | [ClipKIT](https://github.com/JLSteenwyk/ClipKIT) | ![](https://img.shields.io/github/stars/JLSteenwyk/ClipKIT?style=flat-square) | ⭐ C | a multiple sequence alignment-trimming algorithm for accurate phylogenomic inference |
+| [LifeSciences](https://github.com/GoogleCloudPlatform/LifeSciences) | ![](https://img.shields.io/github/stars/GoogleCloudPlatform/LifeSciences?style=flat-square) | ⭐ C | Agentic AI and Google Cloud applications for Pharma and Life Sciences, including Open Agentic Science Engine (OASE) for drug discovery, protein structure prediction, Gemini agents, and medical regu... |
+| [viral-ngs](https://github.com/broadinstitute/viral-ngs) | ![](https://img.shields.io/github/stars/broadinstitute/viral-ngs?style=flat-square) | ⭐ C | viral-ngs: command line tools and wrappers for processing raw viral genomic data |
 
 ---
 
