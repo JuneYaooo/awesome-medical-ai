@@ -455,6 +455,8 @@
 | [ClipKIT](https://github.com/JLSteenwyk/ClipKIT) | ![](https://img.shields.io/github/stars/JLSteenwyk/ClipKIT?style=flat-square) | ⭐ C | a multiple sequence alignment-trimming algorithm for accurate phylogenomic inference |
 | [LifeSciences](https://github.com/GoogleCloudPlatform/LifeSciences) | ![](https://img.shields.io/github/stars/GoogleCloudPlatform/LifeSciences?style=flat-square) | ⭐ C | Agentic AI and Google Cloud applications for Pharma and Life Sciences, including Open Agentic Science Engine (OASE) for drug discovery, protein structure prediction, Gemini agents, and medical regu... |
 | [viral-ngs](https://github.com/broadinstitute/viral-ngs) | ![](https://img.shields.io/github/stars/broadinstitute/viral-ngs?style=flat-square) | ⭐ C | viral-ngs: command line tools and wrappers for processing raw viral genomic data |
+| [pasta](https://github.com/DylanCosto/pasta) | ![](https://img.shields.io/github/stars/DylanCosto/pasta?style=flat-square) | ⭐ C | A native Rust SAM/BAM/CRAM/VCF/BCF library, with ntools and vtools |
+| [bonefish](https://github.com/DylanCosto/bonefish) | ![](https://img.shields.io/github/stars/DylanCosto/bonefish?style=flat-square) | ⭐ C | Long-read aligner in Rust for Oxford Nanopore DNA, direct RNA, cDNA and PacBio HiFi reads. |
 
 ---
 
