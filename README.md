@@ -459,6 +459,7 @@
 | [bonefish](https://github.com/DylanCosto/bonefish) | ![](https://img.shields.io/github/stars/DylanCosto/bonefish?style=flat-square) | ⭐ C | Long-read aligner in Rust for Oxford Nanopore DNA, direct RNA, cDNA and PacBio HiFi reads. |
 | [GECCO](https://github.com/zellerlab/GECCO) | ![](https://img.shields.io/github/stars/zellerlab/GECCO?style=flat-square) | ⭐ C | GEne Cluster prediction with COnditional random fields. |
 | [GaNDLF](https://github.com/mlcommons/GaNDLF) | ![](https://img.shields.io/github/stars/mlcommons/GaNDLF?style=flat-square) | ⭐ C | A generalizable application framework for segmentation, regression, and classification using PyTorch |
+| [starfish](https://github.com/egluckthaler/starfish) | ![](https://img.shields.io/github/stars/egluckthaler/starfish?style=flat-square) | ⭐ C | starfish: a modular toolkit for giant mobile element annotation |
 
 ---
 
