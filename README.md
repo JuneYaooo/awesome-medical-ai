@@ -298,6 +298,7 @@
 | [PyHealth](https://github.com/sunlabuiuc/PyHealth) | ![](https://img.shields.io/github/stars/sunlabuiuc/PyHealth?style=flat-square) | ⭐ C | A deep learning toolkit for healthcare AI: EHR (MIMIC, eICU, OMOP), clinical text, signals and imaging. 30+ models, reproducible pipelines. |
 | [openrecord](https://github.com/Fan-Pier-Labs/openrecord) | ![](https://img.shields.io/github/stars/Fan-Pier-Labs/openrecord?style=flat-square) | ⭐ C | Let Claude read and manage your Epic MyChart health records — labs, meds, messages, refills, imaging. Claude Desktop extension (MCP server), iOS app, and CLI. Runs on your device. |
 | [health-cua](https://github.com/ybkim95/health-cua) | ![](https://img.shields.io/github/stars/ybkim95/health-cua?style=flat-square) | ⭐ C | Health-CUA: Evaluating Clinical Computer Using Agents in Electronic Health Records |
+| [Health-Agent-Environment](https://github.com/thetahealth/Health-Agent-Environment) | ![](https://img.shields.io/github/stars/thetahealth/Health-Agent-Environment?style=flat-square) | ⭐ C | Synthetic patients whose true state is known, 300 questions for health agents, and an open clinical graph with a source for every statement |
 ## NLP & Text Mining
 
 > Medical NLP models and clinical text processing.
