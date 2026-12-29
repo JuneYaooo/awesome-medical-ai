@@ -154,6 +154,7 @@
 | [rplatypus](https://github.com/maju116/rplatypus) | ![](https://img.shields.io/github/stars/maju116/rplatypus?style=flat-square) | ⭐ C | Deep learning for medical images in R: semantic and instance segmentation, object detection, 2D and 3D, DICOM and NIfTI, one specification. |
 | [CTK](https://github.com/commontk/CTK) | ![](https://img.shields.io/github/stars/commontk/CTK?style=flat-square) | ⭐ C | A set of common support code for medical imaging, surgical navigation, and related purposes. |
 | [brainchop](https://github.com/neuroneural/brainchop) | ![](https://img.shields.io/github/stars/neuroneural/brainchop?style=flat-square) | ⭐ C | Brainchop: In-browser 3D MRI rendering and segmentation |
+| [DRAN](https://github.com/simonZhou86/en_dran) | ![](https://img.shields.io/github/stars/simonZhou86/en_dran?style=flat-square) | ⭐ C | Edge-enhanced dilated residual attention network with parameter-free weighted nuclear norm softmax fusion for CT/MRI and MRI/SPECT multimodal medical image fusion ([arXiv:2411.11799](https://arxiv.org/abs/2411.11799)). |
 | [MultiCaRe_Dataset](https://github.com/mauro-nievoff/MultiCaRe_Dataset) | ![](https://img.shields.io/github/stars/mauro-nievoff/MultiCaRe_Dataset?style=flat-square) | ⭐ C | Open-source multimodal dataset: 130K+ clinical cases & 220K+ medical images from PubMed Central |
 
 ---
