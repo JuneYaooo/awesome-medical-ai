@@ -155,6 +155,7 @@
 | [CTK](https://github.com/commontk/CTK) | ![](https://img.shields.io/github/stars/commontk/CTK?style=flat-square) | ⭐ C | A set of common support code for medical imaging, surgical navigation, and related purposes. |
 | [brainchop](https://github.com/neuroneural/brainchop) | ![](https://img.shields.io/github/stars/neuroneural/brainchop?style=flat-square) | ⭐ C | Brainchop: In-browser 3D MRI rendering and segmentation |
 | [MultiCaRe_Dataset](https://github.com/mauro-nievoff/MultiCaRe_Dataset) | ![](https://img.shields.io/github/stars/mauro-nievoff/MultiCaRe_Dataset?style=flat-square) | ⭐ C | Open-source multimodal dataset: 130K+ clinical cases & 220K+ medical images from PubMed Central |
+| [voxplane](https://github.com/junforge-dev/voxplane) | ![](https://img.shields.io/github/stars/junforge-dev/voxplane?style=flat-square) | ⭐ C | Fast, lightweight desktop DICOM viewer for macOS and Windows. Open large CT series from folders or ZIP files, explore MPR and 3D, and measure CT, MR and PET/CT locally. |
 
 ---
 
