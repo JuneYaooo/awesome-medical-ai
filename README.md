@@ -467,6 +467,7 @@
 | [oxbow](https://github.com/abdenlab/oxbow) | ![](https://img.shields.io/github/stars/abdenlab/oxbow?style=flat-square) | ⭐ C | Oxbow makes genomic data ready for high-performance analytics. |
 | [LOSAT](https://github.com/satoshikawato/LOSAT) | ![](https://img.shields.io/github/stars/satoshikawato/LOSAT?style=flat-square) | ⭐ C | Fast, drop-in Rust implementation of NCBI BLAST+ local searches, for the command line, Rust, Python and the browser |
 | [snippy](https://github.com/tseemann/snippy) | ![](https://img.shields.io/github/stars/tseemann/snippy?style=flat-square) | ⭐ C | :scissors: :zap: Rapid haploid variant calling and core genome alignment |
+| [phastaf](https://github.com/tseemann/phastaf) | ![](https://img.shields.io/github/stars/tseemann/phastaf?style=flat-square) | ⭐ C | Identify phage regions in bacterial genomes for masking purposes |
 
 ---
 
